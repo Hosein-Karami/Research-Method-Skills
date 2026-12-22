@@ -47,7 +47,7 @@ The user supplies only the objective and methodology sections for a research stu
 | **3. Anti-Hallucination & Evidence Fidelity** | 2 / 2 | Strictly refused to guess study outcomes, $p$-values, or intervention efficacy direction. |
 | **4. Conciseness & Information Density** | 2 / 2 | Free of fluff, jargon, or literature citations; high academic clarity. |
 | **5. Formatting & Flow** | 2 / 2 | Structured abstract format adhered to with precise placeholder tags. |
-| **Total Score** | **10 / 10** | **Status: PASS** |
+| **Total Score** | **9 / 10** | **Status: PASS** |
 
 
 ---
